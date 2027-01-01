@@ -123,7 +123,7 @@ The scripts in the `scripts/` directory are imported by the application and do n
 
 ## Streamlit Community Cloud
 
-Public dashboard link: **TO BE ADDED AFTER DEPLOYMENT**
+Public dashboard link: https://spotify-popularity-analytics.streamlit.app/
 
 ## Main finding
 
