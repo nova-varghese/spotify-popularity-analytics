@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw datasets
+data/raw/
+*.csv
+
+# User authentication database
+data/processed/users.db*
+
+# Credentials
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.zip
+.DS_Store
+Thumbs.db
