@@ -43,6 +43,18 @@ spotify-popularity/
     └── processed/               # Generated SQLite databases
 ```
 
+## File descriptions
+
+- `01_spotify_analysis.ipynb` - Main notebook containing data cleaning, exploratory data analysis, custom logic, SQL database creation, queries and conclusions.
+- `app.py` - Interactive Streamlit dashboard.
+- `scripts/auth.py` - Handles user registration, login, password hashing and logout.
+- `scripts/custom_functions.py` - Contains functions for classifying track popularity and artist audience size.
+- `scripts/data_loader.py` - Loads data from SQLite and executes SQL ranking queries.
+- `scripts/interpretations.py` - Contains written interpretations of the analysis results.
+- `scripts/plots.py` - Contains reusable Matplotlib and Seaborn visualization functions.
+- `requirements.txt` - Lists the Python packages required to run the project.
+- `README.md` - Provides project information, dataset source and execution instructions.
+
 ## Installation and execution order
 
 Run the following steps from the project root directory.
@@ -124,11 +136,3 @@ The scripts in the `scripts/` directory are imported by the application and do n
 ## Streamlit Community Cloud
 
 Public dashboard link: https://spotify-popularity-analytics.streamlit.app/
-
-## Main finding
-
-Artist-related characteristics, particularly artist popularity and audience size, show stronger individual correlations with track popularity than the audio features examined. These findings describe associations within the dataset and do not establish causal relationships.
-
-## Submission
-
-The Moodle ZIP contains the project source code, this README and the requirements file. Raw CSV files, generated SQLite databases and the virtual environment are excluded. The source data can be downloaded from the Kaggle link above, and the analysis notebook can regenerate the Spotify database.
